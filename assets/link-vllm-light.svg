@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="32" viewBox="0 0 160 32">
+<style>
+@keyframes d1{0.00%{fill:#c6cfdc}9.17%{fill:#c6cfdc}16.67%{fill:#c6dcd7}25.83%{fill:#c6dcd7}33.33%{fill:#dcd3c6}42.50%{fill:#dcd3c6}50.00%{fill:#d3c6dc}59.17%{fill:#d3c6dc}66.67%{fill:#c6d8dc}75.83%{fill:#c6d8dc}83.33%{fill:#dccbc6}92.50%{fill:#dccbc6}100.00%{fill:#c6cfdc}}
+@keyframes e1{0.00%{stroke:#c6cfdc}9.17%{stroke:#c6cfdc}16.67%{stroke:#c6dcd7}25.83%{stroke:#c6dcd7}33.33%{stroke:#dcd3c6}42.50%{stroke:#dcd3c6}50.00%{stroke:#d3c6dc}59.17%{stroke:#d3c6dc}66.67%{stroke:#c6d8dc}75.83%{stroke:#c6d8dc}83.33%{stroke:#dccbc6}92.50%{stroke:#dccbc6}100.00%{stroke:#c6cfdc}}
+.a1{animation:d1 72s ease-in-out infinite}
+.s1{animation:e1 72s ease-in-out infinite}
+@keyframes d2{0.00%{fill:#90a4c1}9.17%{fill:#90a4c1}16.67%{fill:#90c1b4}25.83%{fill:#90c1b4}33.33%{fill:#c1ac90}42.50%{fill:#c1ac90}50.00%{fill:#ac90c1}59.17%{fill:#ac90c1}66.67%{fill:#90b7c1}75.83%{fill:#90b7c1}83.33%{fill:#c19b90}92.50%{fill:#c19b90}100.00%{fill:#90a4c1}}
+@keyframes e2{0.00%{stroke:#90a4c1}9.17%{stroke:#90a4c1}16.67%{stroke:#90c1b4}25.83%{stroke:#90c1b4}33.33%{stroke:#c1ac90}42.50%{stroke:#c1ac90}50.00%{stroke:#ac90c1}59.17%{stroke:#ac90c1}66.67%{stroke:#90b7c1}75.83%{stroke:#90b7c1}83.33%{stroke:#c19b90}92.50%{stroke:#c19b90}100.00%{stroke:#90a4c1}}
+.a2{animation:d2 72s ease-in-out infinite}
+.s2{animation:e2 72s ease-in-out infinite}
+@keyframes d3{0.00%{fill:#5478ab}9.17%{fill:#5478ab}16.67%{fill:#54ab95}25.83%{fill:#54ab95}33.33%{fill:#ab8754}42.50%{fill:#ab8754}50.00%{fill:#8754ab}59.17%{fill:#8754ab}66.67%{fill:#549aab}75.83%{fill:#549aab}83.33%{fill:#ab6854}92.50%{fill:#ab6854}100.00%{fill:#5478ab}}
+@keyframes e3{0.00%{stroke:#5478ab}9.17%{stroke:#5478ab}16.67%{stroke:#54ab95}25.83%{stroke:#54ab95}33.33%{stroke:#ab8754}42.50%{stroke:#ab8754}50.00%{stroke:#8754ab}59.17%{stroke:#8754ab}66.67%{stroke:#549aab}75.83%{stroke:#549aab}83.33%{stroke:#ab6854}92.50%{stroke:#ab6854}100.00%{stroke:#5478ab}}
+.a3{animation:d3 72s ease-in-out infinite}
+.s3{animation:e3 72s ease-in-out infinite}
+@keyframes d4{0.00%{fill:#39567f}9.17%{fill:#39567f}16.67%{fill:#397f6d}25.83%{fill:#397f6d}33.33%{fill:#7f6239}42.50%{fill:#7f6239}50.00%{fill:#62397f}59.17%{fill:#62397f}66.67%{fill:#39717f}75.83%{fill:#39717f}83.33%{fill:#7f4939}92.50%{fill:#7f4939}100.00%{fill:#39567f}}
+@keyframes e4{0.00%{stroke:#39567f}9.17%{stroke:#39567f}16.67%{stroke:#397f6d}25.83%{stroke:#397f6d}33.33%{stroke:#7f6239}42.50%{stroke:#7f6239}50.00%{stroke:#62397f}59.17%{stroke:#62397f}66.67%{stroke:#39717f}75.83%{stroke:#39717f}83.33%{stroke:#7f4939}92.50%{stroke:#7f4939}100.00%{stroke:#39567f}}
+.a4{animation:d4 72s ease-in-out infinite}
+.s4{animation:e4 72s ease-in-out infinite}
+.bg{fill:#ffffff}
+.card{fill:#f6f8fa;stroke:#d0d7de;stroke-width:1}
+.fg{fill:#1f2328;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif}
+.mute{fill:#656d76;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif}
+.faint{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace}
+.ico,.arrow,.ic{animation:e3 72s ease-in-out infinite}
+.tag{animation:e2 72s ease-in-out infinite}
+.mono{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes draw{to{stroke-dashoffset:0}}
+.r{opacity:0;animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards}
+.f{opacity:0;animation:fade 1s ease forwards}
+
+.pl{fill:#f6f8fa;stroke:#d0d7de;stroke-width:1}
+.ic{stroke:#656d76;stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important}}
+</style>
+<g class="a3">
+<g class="r" style="animation-delay:0.44s">
+<rect class="pl" x=".5" y=".5" width="159" height="31" rx="15.5"/>
+<g class="ic" transform="translate(19,16)"><path d="M-4.5 -2.5l-3 2.5 3 2.5M4.5 -2.5l3 2.5-3 2.5M1.5 -5.5l-3 11"/></g>
+<text x="33" y="20.5" class="fg" font-size="13" font-weight="500">IBM / vLLM-Hook</text>
+</g>
+</g>
+</svg>

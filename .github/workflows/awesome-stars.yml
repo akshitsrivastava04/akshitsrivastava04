@@ -1,0 +1,32 @@
+name: Update Awesome Stars
+
+on:
+  schedule:
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  awesome-stars:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate AWESOME-STARS.md
+        run: |
+          pip install --quiet starred
+          starred --username "${{ github.repository_owner }}" --sort --token "${{ secrets.GITHUB_TOKEN }}" > AWESOME-STARS.md
+
+      - name: Commit AWESOME-STARS.md
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add AWESOME-STARS.md
+          git diff --cached --quiet || git commit -m "chore: update awesome stars"
+          git push

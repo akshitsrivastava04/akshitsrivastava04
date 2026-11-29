@@ -1,0 +1,88 @@
+{
+  "stats": {
+    "contributions": 293,
+    "gh": {
+      "commits": 269,
+      "prs": 10,
+      "issues": 14,
+      "reviews": 7,
+      "contributed": 14,
+      "all_prs": 10,
+      "merged_prs": 7,
+      "all_issues": 14
+    },
+    "repos": 21,
+    "stars": 8,
+    "repo_stars": {
+      "vLLM-Hook": 1,
+      "akshitsrivastava04": 1,
+      "BastionDocs": 1,
+      "OmdenawebApp": 2,
+      "ProjectArena-ML": 1,
+      "MRI-Brain-Tumor-Diagnosis": 2
+    },
+    "followers": 11,
+    "current": 0,
+    "longest": 7,
+    "latest": {
+      "name": "vLLM-Hook",
+      "pushedAt": "2026-11-12T19:43:21Z"
+    },
+    "days": [],
+    "langs": [
+      ["Python", 147634],
+      ["Jupyter Notebook", 3496614],
+      ["JavaScript", 44842],
+      ["CSS", 26909],
+      ["HTML", 12675],
+      ["TypeScript", 12301]
+    ]
+  },
+  "contrib": [
+    {
+      "slug": "contrib-ibm-vllm-hook",
+      "name": "IBM / vLLM-Hook",
+      "desc": [
+        "vllm plug-in for programming internal states",
+        "of models deployed on vllm."
+      ],
+      "tags": ["python"],
+      "meta": [
+        ["star", 173],
+        ["pr", 5],
+        ["issue", 5]
+      ],
+      "url": "https://github.com/IBM/vLLM-Hook/pulls?q=is%3Apr+author%3Aakshitsrivastava04",
+      "stars": 173
+    },
+    {
+      "slug": "contrib-cdsvitbhopal-projectarena-ml",
+      "name": "cdsvitbhopal / ProjectArena-ML",
+      "desc": [
+        "open-source showcase for machine learning",
+        "and data science projects."
+      ],
+      "tags": ["jupyter notebook"],
+      "meta": [
+        ["star", 28],
+        ["pr", 2],
+        ["issue", 1]
+      ],
+      "url": "https://github.com/cdsvitbhopal/ProjectArena-ML/pulls?q=is%3Apr+author%3Aakshitsrivastava04",
+      "stars": 28
+    }
+  ],
+  "followers": [
+    [27, "TechieSamosa", 112872086, "Aditya Khamitkar"],
+    [17, "Demon-2-Angel", 110346786, "Aniruddha Kumar"],
+    [15, "mohak34", 113541497, "Mohak S"],
+    [13, "aditya9277", 88902527, "A D I T Y A"],
+    [9, "BhaveshBhakta", 135531193, "Bhavesh Bhakta"],
+    [8, "nikhil-mat", 70559550, "Nikhil Mathur"],
+    [2, "sooryaanshshrivastav", 169356721, "Sooryaansh Shrivastav"],
+    [2, "ZackX11", 90127875, "Mukund Yadav"],
+    [1, "ShashwatAgrawal2003", 142414306, "ShashwatAgrawal2003"],
+    [0, "mahejain", 196968481, "Mahek"],
+    [0, "WITCHER004", 135634505, "Aryaman"]
+  ]
+}
