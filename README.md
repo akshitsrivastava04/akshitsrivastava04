@@ -18,7 +18,7 @@
 </p>
 
 ```text
-  🏛️  SWE @ IOS-MCN Lab, IIT Delhi     • Radio calibration, software releases & AI radio optimization
+  🏛️  SWE @ IOS-MCN Lab, IIT Delhi     • software releases & AI radio optimization
   ⚡  Ex-SWE @ W4S Lab, IIT Delhi      • Real-time 5G fault-analysis DL on Jetson AGX + CUDA kernels
   🛰️  Ex-Intern @ RRSC North, ISRO     • ML/DL geospatial disease early-warning (47th ACRS 2026)
   🔬  Open Source @ IBM Research       • Contributor to IBM/vLLM-Hook (LLM hidden-state steering)
