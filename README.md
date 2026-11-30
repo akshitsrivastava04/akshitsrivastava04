@@ -18,7 +18,7 @@
 </p>
 
 ```text
-  🏛️  SWE @ IOS-MCN Lab, IIT Delhi     • software releases & AI radio optimization
+  🏛️  SWE @ IOS-MCN Lab, IIT Delhi     • Radio calibration, software releases & AI radio optimization
   ⚡  Ex-SWE @ W4S Lab, IIT Delhi      • Real-time 5G fault-analysis DL on Jetson AGX + CUDA kernels
   🛰️  Ex-Intern @ RRSC North, ISRO     • ML/DL geospatial disease early-warning (47th ACRS 2026)
   🔬  Open Source @ IBM Research       • Contributor to IBM/vLLM-Hook (LLM hidden-state steering)
@@ -64,7 +64,7 @@
 ### contributed to
 
 <!--START_SECTION:contributed-->
-<a href="https://github.com/IBM/vLLM-Hook/pulls?q=is%3Apr+author%3Aakshitsrivastava04"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contrib-ibm-vllm-hook-dark.svg"><img alt="IBM / vLLM-Hook" src="assets/contrib-ibm-vllm-hook-light.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/cdsvitbhopal/ProjectArena-ML/pulls?q=is%3Apr+author%3Aakshitsrivastava04"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contrib-cdsvitbhopal-projectarena-ml-dark.svg"><img alt="cdsvitbhopal / ProjectArena-ML" src="assets/contrib-cdsvitbhopal-projectarena-ml-light.svg" width="49%"></picture></a>
+<a href="https://github.com/IBM/vLLM-Hook/pulls?q=is%3Apr+author%3Aakshitsrivastava04"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contrib-ibm-vllm-hook-dark.svg"><img alt="IBM / vLLM-Hook" src="assets/contrib-ibm-vllm-hook-light.svg" width="49%"></picture></a>
 <!--END_SECTION:contributed-->
 
 <br>
@@ -79,12 +79,12 @@
 
 <!--START_SECTION:lang-bars-->
 ```txt
-Python              144.2 KB   🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   42.27 %
-Jupyter Notebook    102.4 KB   🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   30.03 %
-JavaScript           43.8 KB   🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   12.84 %
-CSS                  26.3 KB   🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜    7.70 %
-HTML                 12.4 KB   🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜    3.63 %
-TypeScript           12.0 KB   🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜    3.52 %
+Python              262.1 KB   🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   48.90 %
+Jupyter Notebook    157.3 KB   🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   29.34 %
+JavaScript           44.3 KB   🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜    8.26 %
+TypeScript           31.6 KB   🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜    5.90 %
+CSS                  26.7 KB   🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜    4.98 %
+HTML                 14.1 KB   🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜    2.62 %
 ```
 <!--END_SECTION:lang-bars-->
 
