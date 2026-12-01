@@ -1,18 +1,18 @@
 {
   "stats": {
-    "contributions": 288,
+    "contributions": 295,
     "gh": {
-      "commits": 265,
+      "commits": 272,
       "prs": 8,
       "issues": 5,
       "reviews": 3,
       "contributed": 1,
       "all_prs": 10,
       "merged_prs": 7,
-      "all_issues": 14
+      "all_issues": 8
     },
-    "repos": 21,
-    "stars": 8,
+    "repos": 20,
+    "stars": 6,
     "repo_stars": {
       "akshitsrivastava04": 1,
       "vLLM-Hook": 1,
@@ -31,13 +31,12 @@
       "GDSC_MACHINE_LEARNING_Akshit-Srivastava": 0,
       "OmdenawebApp": 2,
       "ProjectArena-ML": 1,
-      "MRI-Brain-Tumor-Diagnosis": 2,
       "starter-discord-bot": 0,
       "Coffee": 0,
       "BastionDocs": 1
     },
     "followers": 11,
-    "current": 2,
+    "current": 3,
     "longest": 11,
     "latest": {
       "name": "RARE-Research-Agent-with-Retrieval-and-Explaination",
@@ -1506,17 +1505,21 @@
       ],
       [
         "2026-11-30",
-        7
+        12
+      ],
+      [
+        "2026-12-01",
+        2
       ]
     ],
     "langs": [
       [
         "Jupyter Notebook",
-        5367998
+        1871384
       ],
       [
         "Python",
-        268397
+        266645
       ],
       [
         "JavaScript",
@@ -1528,11 +1531,11 @@
       ],
       [
         "CSS",
-        27326
+        24854
       ],
       [
         "HTML",
-        14399
+        5550
       ]
     ]
   },
