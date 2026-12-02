@@ -1,21 +1,21 @@
 {
   "stats": {
-    "contributions": 295,
+    "contributions": 304,
     "gh": {
-      "commits": 272,
-      "prs": 8,
+      "commits": 280,
+      "prs": 9,
       "issues": 5,
       "reviews": 3,
       "contributed": 1,
-      "all_prs": 10,
+      "all_prs": 11,
       "merged_prs": 7,
       "all_issues": 8
     },
-    "repos": 20,
+    "repos": 19,
     "stars": 6,
     "repo_stars": {
-      "akshitsrivastava04": 1,
       "vLLM-Hook": 1,
+      "akshitsrivastava04": 1,
       "neuron-explorer": 0,
       "opensre": 0,
       "sionna-rk": 0,
@@ -31,12 +31,11 @@
       "GDSC_MACHINE_LEARNING_Akshit-Srivastava": 0,
       "OmdenawebApp": 2,
       "ProjectArena-ML": 1,
-      "starter-discord-bot": 0,
       "Coffee": 0,
       "BastionDocs": 1
     },
     "followers": 11,
-    "current": 3,
+    "current": 4,
     "longest": 11,
     "latest": {
       "name": "RARE-Research-Agent-with-Retrieval-and-Explaination",
@@ -1509,7 +1508,11 @@
       ],
       [
         "2026-12-01",
-        2
+        5
+      ],
+      [
+        "2026-12-02",
+        6
       ]
     ],
     "langs": [
