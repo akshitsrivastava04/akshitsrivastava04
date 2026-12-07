@@ -1,8 +1,8 @@
 {
   "stats": {
-    "contributions": 328,
+    "contributions": 301,
     "gh": {
-      "commits": 303,
+      "commits": 276,
       "prs": 9,
       "issues": 5,
       "reviews": 3,
@@ -1501,6 +1501,10 @@
       ],
       [
         "2026-12-06",
+        0
+      ],
+      [
+        "2026-12-07",
         0
       ]
     ],
