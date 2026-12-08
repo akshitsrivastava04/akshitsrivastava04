@@ -14,8 +14,8 @@
     "repos": 20,
     "stars": 14,
     "repo_stars": {
-      "NeuroLens": 3,
       "akshitsrivastava04": 2,
+      "NeuroLens": 3,
       "vLLM-Hook": 1,
       "neuron-explorer": 1,
       "opensre": 1,
@@ -1570,7 +1570,7 @@
   ],
   "followers": [
     [
-      27,
+      28,
       "TechieSamosa",
       112872086,
       "Aditya Khamitkar"
