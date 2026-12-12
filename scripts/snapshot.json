@@ -7,15 +7,15 @@
       "issues": 5,
       "reviews": 3,
       "contributed": 1,
-      "all_prs": 18,
-      "merged_prs": 14,
+      "all_prs": 21,
+      "merged_prs": 17,
       "all_issues": 8
     },
     "repos": 20,
     "stars": 14,
     "repo_stars": {
-      "akshitsrivastava04": 2,
       "NeuroLens": 3,
+      "akshitsrivastava04": 2,
       "vLLM-Hook": 1,
       "neuron-explorer": 1,
       "opensre": 1,
@@ -40,7 +40,7 @@
     "longest": 5,
     "latest": {
       "name": "NeuroLens",
-      "pushedAt": "2026-12-11T08:03:18Z"
+      "pushedAt": "2026-12-12T21:53:43Z"
     },
     "days": [
       [
@@ -1535,7 +1535,7 @@
       ],
       [
         "Python",
-        406050
+        414883
       ],
       [
         "JavaScript",
