@@ -73,6 +73,14 @@ LINKS = [
 
 PROJECTS = [
     {
+        "slug": "proj-neurolens",
+        "name": "NeuroLens",
+        "repo": "NeuroLens",
+        "url": "https://github.com/akshitsrivastava04/NeuroLens",
+        "desc": ["hook-free mechanistic interpretability via", "torch.export & fullgraph graph rewriting."],
+        "tags": ["pytorch", "torch.compile", "mech-interp"],
+    },
+    {
         "slug": "proj-rare",
         "name": "RARE",
         "repo": "RARE-Research-Agent-with-Retrieval-and-Explaination",
