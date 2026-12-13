@@ -54,6 +54,7 @@
 <br>
 
 ### featured projects
+<p align="center"><a href="https://github.com/akshitsrivastava04/neurolens"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg"><img alt="NeuroLens" src="assets/banner.svg" width="49%"></picture></a></p>
 
 <p align="center"><a href="https://github.com/akshitsrivastava04/RARE-Research-Agent-with-Retrieval-and-Explaination"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-rare-dark.svg"><img alt="RARE" src="assets/proj-rare-light.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/akshitsrivastava04/vLLM-Hook"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-vllm-hook-dark.svg"><img alt="vLLM-Hook" src="assets/proj-vllm-hook-light.svg" width="49%"></picture></a></p>
 
