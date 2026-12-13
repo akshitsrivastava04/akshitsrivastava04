@@ -1,14 +1,14 @@
 {
   "stats": {
-    "contributions": 327,
+    "contributions": 335,
     "gh": {
-      "commits": 295,
-      "prs": 16,
+      "commits": 299,
+      "prs": 20,
       "issues": 5,
       "reviews": 3,
       "contributed": 1,
-      "all_prs": 21,
-      "merged_prs": 17,
+      "all_prs": 22,
+      "merged_prs": 18,
       "all_issues": 8
     },
     "repos": 20,
@@ -36,41 +36,13 @@
       "BastionDocs": 1
     },
     "followers": 11,
-    "current": 2,
+    "current": 1,
     "longest": 5,
     "latest": {
       "name": "NeuroLens",
-      "pushedAt": "2026-12-12T21:53:43Z"
+      "pushedAt": "2026-12-12T21:58:54Z"
     },
     "days": [
-      [
-        "2025-12-07",
-        4
-      ],
-      [
-        "2025-12-08",
-        1
-      ],
-      [
-        "2025-12-09",
-        1
-      ],
-      [
-        "2025-12-10",
-        4
-      ],
-      [
-        "2025-12-11",
-        1
-      ],
-      [
-        "2025-12-12",
-        0
-      ],
-      [
-        "2025-12-13",
-        1
-      ],
       [
         "2025-12-14",
         1
@@ -1526,6 +1498,10 @@
       [
         "2026-12-12",
         0
+      ],
+      [
+        "2026-12-13",
+        8
       ]
     ],
     "langs": [
@@ -1535,7 +1511,7 @@
       ],
       [
         "Python",
-        414883
+        424364
       ],
       [
         "JavaScript",
