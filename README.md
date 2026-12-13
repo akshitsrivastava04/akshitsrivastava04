@@ -64,7 +64,7 @@
 ### contributed to
 
 <!--START_SECTION:contributed-->
-<a href="https://github.com/IBM/vLLM-Hook/pulls?q=is%3Apr+author%3Aakshitsrivastava04"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contrib-ibm-vllm-hook-dark.svg"><img alt="IBM / vLLM-Hook" src="assets/contrib-ibm-vllm-hook-light.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/cdsvitbhopal/ProjectArena-ML/pulls?q=is%3Apr+author%3Aakshitsrivastava04"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contrib-cdsvitbhopal-projectarena-ml-dark.svg"><img alt="cdsvitbhopal / ProjectArena-ML" src="assets/contrib-cdsvitbhopal-projectarena-ml-light.svg" width="49%"></picture></a>
+<a href="https://github.com/IBM/vLLM-Hook/pulls?q=is%3Apr+author%3Aakshitsrivastava04"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contrib-ibm-vllm-hook-dark.svg"><img alt="IBM / vLLM-Hook" src="assets/contrib-ibm-vllm-hook-light.svg" width="49%"></picture></a>
 <!--END_SECTION:contributed-->
 
 <br>
@@ -79,12 +79,12 @@
 
 <!--START_SECTION:lang-bars-->
 ```txt
-Python              323.3 KB   🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜   66.84 %
-Jupyter Notebook     54.8 KB   🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   11.34 %
-JavaScript           44.3 KB   🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜    9.15 %
-TypeScript           31.6 KB   🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜    6.53 %
-CSS                  24.3 KB   🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜    5.02 %
-HTML                  5.4 KB   ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜    1.12 %
+Python              414.4 KB   🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜   72.10 %
+Jupyter Notebook     54.8 KB   🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜    9.54 %
+JavaScript           44.3 KB   🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜    7.70 %
+TypeScript           31.6 KB   🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜    5.50 %
+CSS                  24.3 KB   🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜    4.22 %
+HTML                  5.4 KB   ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜    0.94 %
 ```
 <!--END_SECTION:lang-bars-->
 

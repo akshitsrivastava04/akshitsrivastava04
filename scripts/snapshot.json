@@ -2,11 +2,11 @@
   "stats": {
     "contributions": 337,
     "gh": {
-      "commits": 306,
-      "prs": 23,
-      "issues": 8,
-      "reviews": 19,
-      "contributed": 13,
+      "commits": 300,
+      "prs": 21,
+      "issues": 5,
+      "reviews": 3,
+      "contributed": 1,
       "all_prs": 23,
       "merged_prs": 19,
       "all_issues": 8
@@ -39,8 +39,8 @@
     "current": 1,
     "longest": 5,
     "latest": {
-      "name": "vLLM-Hook",
-      "pushedAt": "2026-12-01T17:42:35Z"
+      "name": "NeuroLens",
+      "pushedAt": "2026-12-13T18:21:55Z"
     },
     "days": [
       [
@@ -1511,7 +1511,7 @@
       ],
       [
         "Python",
-        331034
+        424364
       ],
       [
         "JavaScript",
@@ -1558,33 +1558,6 @@
       ],
       "url": "https://github.com/IBM/vLLM-Hook/pulls?q=is%3Apr+author%3Aakshitsrivastava04",
       "stars": 180
-    },
-    {
-      "slug": "contrib-cdsvitbhopal-projectarena-ml",
-      "name": "cdsvitbhopal / ProjectArena-ML",
-      "desc": [
-        "An Open-Source repository where anyone can",
-        "showcase their skills by contributing in..."
-      ],
-      "tags": [
-        "jupyter notebook"
-      ],
-      "meta": [
-        [
-          "star",
-          28
-        ],
-        [
-          "pr",
-          2
-        ],
-        [
-          "issue",
-          1
-        ]
-      ],
-      "url": "https://github.com/cdsvitbhopal/ProjectArena-ML/pulls?q=is%3Apr+author%3Aakshitsrivastava04",
-      "stars": 28
     }
   ],
   "followers": [
