@@ -1,21 +1,21 @@
 {
   "stats": {
-    "contributions": 328,
+    "contributions": 332,
     "gh": {
-      "commits": 291,
-      "prs": 21,
+      "commits": 293,
+      "prs": 23,
       "issues": 5,
       "reviews": 3,
       "contributed": 1,
-      "all_prs": 23,
-      "merged_prs": 19,
+      "all_prs": 25,
+      "merged_prs": 21,
       "all_issues": 8
     },
     "repos": 20,
     "stars": 14,
     "repo_stars": {
-      "akshitsrivastava04": 2,
       "NeuroLens": 3,
+      "akshitsrivastava04": 2,
       "vLLM-Hook": 1,
       "neuron-explorer": 1,
       "opensre": 1,
@@ -36,11 +36,11 @@
       "BastionDocs": 1
     },
     "followers": 11,
-    "current": 2,
+    "current": 3,
     "longest": 5,
     "latest": {
       "name": "NeuroLens",
-      "pushedAt": "2026-12-13T18:21:55Z"
+      "pushedAt": "2026-12-14T19:58:53Z"
     },
     "days": [
       [
@@ -1506,6 +1506,10 @@
       [
         "2026-12-14",
         3
+      ],
+      [
+        "2026-12-15",
+        4
       ]
     ],
     "langs": [
@@ -1515,7 +1519,7 @@
       ],
       [
         "Python",
-        427461
+        433174
       ],
       [
         "JavaScript",
@@ -1566,7 +1570,7 @@
   ],
   "followers": [
     [
-      28,
+      27,
       "TechieSamosa",
       112872086,
       "Aditya Khamitkar"
