@@ -36,7 +36,7 @@
       "BastionDocs": 1
     },
     "followers": 11,
-    "current": 3,
+    "current": 0,
     "longest": 5,
     "latest": {
       "name": "NeuroLens",
@@ -1514,6 +1514,10 @@
       [
         "2026-12-16",
         0
+      ],
+      [
+        "2026-12-17",
+        0
       ]
     ],
     "langs": [
@@ -1557,7 +1561,7 @@
       "meta": [
         [
           "star",
-          183
+          185
         ],
         [
           "pr",
@@ -1569,7 +1573,7 @@
         ]
       ],
       "url": "https://github.com/IBM/vLLM-Hook/pulls?q=is%3Apr+author%3Aakshitsrivastava04",
-      "stars": 183
+      "stars": 185
     }
   ],
   "followers": [
