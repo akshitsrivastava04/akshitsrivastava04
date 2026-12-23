@@ -7,8 +7,8 @@
       "issues": 5,
       "reviews": 3,
       "contributed": 1,
-      "all_prs": 29,
-      "merged_prs": 25,
+      "all_prs": 30,
+      "merged_prs": 26,
       "all_issues": 8
     },
     "repos": 20,
@@ -40,7 +40,7 @@
     "longest": 5,
     "latest": {
       "name": "NeuroLens",
-      "pushedAt": "2026-12-23T10:35:23Z"
+      "pushedAt": "2026-12-23T19:52:21Z"
     },
     "days": [
       [
@@ -1523,7 +1523,7 @@
       ],
       [
         "Python",
-        441128
+        446812
       ],
       [
         "JavaScript",
