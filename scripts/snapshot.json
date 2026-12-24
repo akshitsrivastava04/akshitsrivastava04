@@ -1,22 +1,22 @@
 {
   "stats": {
-    "contributions": 348,
+    "contributions": 354,
     "gh": {
-      "commits": 305,
-      "prs": 28,
-      "issues": 5,
+      "commits": 306,
+      "prs": 31,
+      "issues": 7,
       "reviews": 3,
       "contributed": 1,
-      "all_prs": 30,
-      "merged_prs": 26,
-      "all_issues": 8
+      "all_prs": 33,
+      "merged_prs": 27,
+      "all_issues": 10
     },
     "repos": 20,
     "stars": 14,
     "repo_stars": {
-      "akshitsrivastava04": 2,
-      "NeuroLens": 3,
       "vLLM-Hook": 1,
+      "NeuroLens": 3,
+      "akshitsrivastava04": 2,
       "neuron-explorer": 1,
       "opensre": 1,
       "sionna-rk": 1,
@@ -40,7 +40,7 @@
     "longest": 5,
     "latest": {
       "name": "NeuroLens",
-      "pushedAt": "2026-12-23T19:52:21Z"
+      "pushedAt": "2026-12-24T07:19:12Z"
     },
     "days": [
       [
@@ -1517,7 +1517,7 @@
       ],
       [
         "2026-12-24",
-        2
+        8
       ]
     ],
     "langs": [
@@ -1527,7 +1527,7 @@
       ],
       [
         "Python",
-        446812
+        456321
       ],
       [
         "JavaScript",
@@ -1569,7 +1569,7 @@
         ],
         [
           "issue",
-          5
+          7
         ]
       ],
       "url": "https://github.com/IBM/vLLM-Hook/pulls?q=is%3Apr+author%3Aakshitsrivastava04",
