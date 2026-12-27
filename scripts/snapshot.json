@@ -1,9 +1,9 @@
 {
   "stats": {
-    "contributions": 372,
+    "contributions": 376,
     "gh": {
-      "commits": 318,
-      "prs": 37,
+      "commits": 320,
+      "prs": 39,
       "issues": 7,
       "reviews": 3,
       "contributed": 1,
@@ -14,8 +14,8 @@
     "repos": 20,
     "stars": 14,
     "repo_stars": {
-      "NeuroLens": 3,
       "akshitsrivastava04": 2,
+      "NeuroLens": 3,
       "vLLM-Hook": 1,
       "neuron-explorer": 1,
       "opensre": 1,
@@ -36,41 +36,13 @@
       "BastionDocs": 1
     },
     "followers": 11,
-    "current": 4,
+    "current": 5,
     "longest": 5,
     "latest": {
       "name": "NeuroLens",
       "pushedAt": "2026-12-26T19:30:55Z"
     },
     "days": [
-      [
-        "2025-12-21",
-        0
-      ],
-      [
-        "2025-12-22",
-        0
-      ],
-      [
-        "2025-12-23",
-        0
-      ],
-      [
-        "2025-12-24",
-        0
-      ],
-      [
-        "2025-12-25",
-        0
-      ],
-      [
-        "2025-12-26",
-        0
-      ],
-      [
-        "2025-12-27",
-        0
-      ],
       [
         "2025-12-28",
         0
@@ -1526,6 +1498,10 @@
       [
         "2026-12-26",
         15
+      ],
+      [
+        "2026-12-27",
+        4
       ]
     ],
     "langs": [
