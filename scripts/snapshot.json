@@ -36,7 +36,7 @@
       "BastionDocs": 1
     },
     "followers": 11,
-    "current": 7,
+    "current": 0,
     "longest": 7,
     "latest": {
       "name": "NeuroLens",
@@ -1513,6 +1513,10 @@
       ],
       [
         "2026-12-30",
+        0
+      ],
+      [
+        "2026-12-31",
         0
       ]
     ],
